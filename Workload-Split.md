@@ -1,4 +1,4 @@
-# Workload Split
+This wiki page supposes what the best way is to divide labor on this project such that blocking scenarios, merge conflicts and multiple people working on the same feature can be avoided.
 
 ####Math/ gameplay planning:  
 Stats, leveling experience, for mobs
