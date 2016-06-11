@@ -3,6 +3,9 @@ This wiki page supposes what the best way is to divide labor on this project suc
 ####Math/ gameplay planning:  
 Stats, leveling experience, for mobs
 
+####Exp and leveling up:  
+get xp from mobs, get levels, apply ability points, etc.
+
 ####Game content: 
 Filling out those items.json files such that things will be fun
 
@@ -11,9 +14,6 @@ Make it so you can write a questline and ultimately can 'win' the game
 
 ####Combat mechanics:  
 Anything involved in `Game.battle` like allowing 
-
-####Exp and leveling up:  
-get xp from mobs, get levels, apply ability points, etc.
 
 ####World Map and Traveling:  
 
